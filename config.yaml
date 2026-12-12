@@ -29,7 +29,6 @@ teams:
   - bhess
   - jarvis-brian
   - hartm
-  - xuganyu96
   - owaldron
 
 # access to Trail of Bits audit project board
@@ -57,7 +56,6 @@ teams:
   - dstebila
   members:
   - baentsch
-  - xuganyu96
   - owaldron
   - vsoftco
   - ashman-p
@@ -71,7 +69,6 @@ teams:
   - baentsch
   - bhess
   - christianpaquin
-  - xuganyu96
   - vsoftco
   - RodriM11
   - owaldron
@@ -119,7 +116,6 @@ teams:
   - dstebila
   members:
   - baentsch
-  - xuganyu96
 # liboqs Committers
 # https://github.com/open-quantum-safe/liboqs/blob/main/GOVERNANCE.md#committers-1
 - name: liboqs-committers
@@ -131,7 +127,6 @@ teams:
   - bhess
   - mkannwischer
   - RodriM11
-  - xuganyu96
   - owaldron
 # liboqs CODEOWNERS
 # https://github.com/open-quantum-safe/liboqs/blob/main/.github/CODEOWNERS
@@ -153,7 +148,6 @@ teams:
   - rben-dev
   - rtjk
   - saitomst
-  - xuganyu96
 
 # oqs-provider Maintainers
 # https://github.com/open-quantum-safe/oqs-provider/blob/main/GOVERNANCE.md#maintainers-1
@@ -199,7 +193,6 @@ teams:
   members:
   - baentsch
   - geedo0
-  - xuganyu96
   - asyounke
   - alharrison
 
@@ -261,7 +254,6 @@ teams:
   maintainers:
   - dstebila
   members:
-  - xuganyu96
   - vsoftco
   - 0rlych1kk4
 
