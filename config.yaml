@@ -30,6 +30,7 @@ teams:
   - jarvis-brian
   - hartm
   - owaldron
+  - RodriM11
 
 # access to Trail of Bits audit project board
 - name: trail-of-bits
